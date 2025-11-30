@@ -1,0 +1,14 @@
+{
+  "name": "Wellness Assistant",
+  "description": "Team wellness assistant for Zoho Cliq.",
+  "version": "1.0.0",
+  "bots": [
+    {
+      "name": "wellness_bot",
+      "file": "bot.js",
+      "type": "bot",
+      "events": ["onMessage"],
+      "permissions": ["read_messages", "send_messages"]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "commands": [
+    {
+      "name": "wellness-ai",
+      "description": "AI-powered wellness insights and predictions",
+      "usage": "/wellness-ai <insights|predict|analyze|heatmap>",
+      "handler": "handleWellnessAI"
+    },
+    {
+      "name": "burnout-predict",
+      "description": "Predict burnout risk and get preventive measures",
+      "usage": "/burnout-predict <user|team|timeframe>",
+      "handler": "handleBurnoutPrediction"
+    },
+    {
+      "name": "mood-poll",
+      "description": "Anonymous team mood check-in and social temperature analytics",
+      "usage": "/mood-poll <start|results|history>",
+      "handler": "handleMoodPoll"
+    },
+    {
+      "name": "meeting-analyzer",
+      "description": "Smart meeting analysis and optimization with overload detection",
+      "usage": "/meeting-analyzer <analyze|optimize|report>",
+      "handler": "handleMeetingAnalysis"
+    },
+    {
+      "name": "task-overload",
+      "description": "Detect workload imbalance and suggest AI-powered redistribution",
+      "usage": "/task-overload <analyze|redistribute|balance>",
+      "handler": "handleTaskOverload"
+    },
+    {
+      "name": "focus-mode",
+      "description": "Focus time recommendations and productivity analytics",
+      "usage": "/focus-mode <recommend|schedule|analytics>",
+      "handler": "handleFocusMode"
+    },
+    {
+      "name": "wellness-gamification",
+      "description": "Wellness challenges, points, leaderboards, and achievements",
+      "usage": "/wellness-gamification <challenge|leaderboard|points>",
+      "handler": "handleGamification"
+    },
+    {
+      "name": "heatmap",
+      "description": "Visual wellness heatmaps and patterns for stress and productivity",
+      "usage": "/heatmap <stress|productivity|engagement>",
+      "handler": "handleHeatmap"
+    },
+    {
+      "name": "ai-routine",
+      "description": "AI-generated personalized daily routines with gamification",
+      "usage": "/ai-routine <generate|optimize|implement>",
+      "handler": "handleAIRoutine"
+    },
+    {
+      "name": "toxic-filter",
+      "description": "Toxic message detection and wellness support system",
+      "usage": "/toxic-filter <report|analytics|support>",
+      "handler": "handleToxicFilter"
+    },
+    {
+      "name": "behavior-analysis",
+      "description": "Behavioral pattern recognition for team mental health",
+      "usage": "/behavior-analysis <patterns|risks|interventions>",
+      "handler": "handleBehaviorAnalysis"
+    },
+    {
+      "name": "social-temperature",
+      "description": "Social temperature monitoring and team mood analytics",
+      "usage": "/social-temperature <current|trend|mood>",
+      "handler": "handleSocialTemperature"
+    },
+    {
+      "name": "relationship-health",
+      "description": "Relationship health scoring and team dynamics analysis",
+      "usage": "/relationship-health <score|metrics|dynamics>",
+      "handler": "handleRelationshipHealth"
+    },
+    {
+      "name": "intelligent-nudges",
+      "description": "Configure and manage intelligent wellness nudges",
+      "usage": "/intelligent-nudges <settings|frequency|types>",
+      "handler": "handleIntelligentNudges"
+    },
+    {
+      "name": "wellness-newsfeed",
+      "description": "AI-generated weekly wellness insights and trends",
+      "usage": "/wellness-newsfeed <current|weekly|trends>",
+      "handler": "handleWellnessNewsfeed"
+    },
+    {
+      "name": "wellness",
+      "description": "Get comprehensive team wellness insights and reports",
+      "usage": "/wellness <report|check|tips|status>",
+      "handler": "handleWellnessCommand"
+    },
+    {
+      "name": "stress-check",
+      "description": "Quick team stress assessment and management tips",
+      "usage": "/stress-check <quick|detailed|management>",
+      "handler": "handleStressCheck"
+    },
+    {
+      "name": "productivity",
+      "description": "Team productivity analysis and optimization tips",
+      "usage": "/productivity <analyze|tips|report>",
+      "handler": "handleProductivityCommand"
+    },
+    {
+      "name": "wellness-setup",
+      "description": "Configure wellness monitoring, alerts, and features",
+      "usage": "/wellness-setup <alerts|schedule|preferences>",
+      "handler": "handleWellnessSetup"
+    },
+    {
+      "name": "competition-features",
+      "description": "Access all competition-winning wellness features",
+      "usage": "/competition-features <list|enable|dashboard>",
+      "handler": "handleCompetitionFeatures"
+    }
+  ]
+}
